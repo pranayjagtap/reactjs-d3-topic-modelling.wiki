@@ -1,5 +1,9 @@
 
 Demo video: https://drive.google.com/file/d/1IYfnhB_c5Rr1IpxBvf8bhlc_non3FzaN/view?usp=sharing
+Poster: https://drive.google.com/file/d/1CGAILfI6Y-u2fn-s5CZhuRuK81_nqGLK/view?usp=sharing
+
+Serendip is tool for exploration of long tedious texts and making “serendipitous discoveries” between them.
+Technology Stack: ReactJS, D3, Javascript, HTML,CSS, Bootstrap
 
 Welcome to the react-d3-serendip wiki!
 
