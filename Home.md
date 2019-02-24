@@ -1,4 +1,7 @@
 
+
+Link: https://tinyurl.com/seredndip-asu
+
 Demo video: https://drive.google.com/file/d/1IYfnhB_c5Rr1IpxBvf8bhlc_non3FzaN/view?usp=sharing
 Poster: https://drive.google.com/file/d/1CGAILfI6Y-u2fn-s5CZhuRuK81_nqGLK/view?usp=sharing
 
